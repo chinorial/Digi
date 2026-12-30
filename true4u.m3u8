@@ -2,3 +2,4 @@
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:BANDWIDTH=2496000,CODECS="avc1.77.30,mp4a.40.2",RESOLUTION=1280x720
 https://iptv36.vercel.app/api/true.m3u8?channel=true4u
+https://www.true4u.com/live/
